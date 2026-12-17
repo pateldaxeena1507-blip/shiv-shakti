@@ -392,25 +392,6 @@ function initBeforeAfterSliders(root = document) {
   });
 }
 
-function initHeroBeforeAfter() {
-  const hero = document.getElementById("home-hero");
-  const btn = document.getElementById("hero-ba-toggle");
-  if (!hero || !btn) return;
-  const label = btn.querySelector("[data-hero-ba-label]");
-  let showingBefore = false;
-
-  btn.addEventListener("click", () => {
-    showingBefore = !showingBefore;
-    hero.classList.toggle("is-showing-before", showingBefore);
-    btn.setAttribute("aria-pressed", String(showingBefore));
-    if (label) {
-      label.textContent = showingBefore
-        ? "Showing: Before (Bare Room) — Click for After"
-        : "Preview: Before & After Transformation";
-    }
-  });
-}
-
 /* --------------------------------------------------------------------------
    4. Services Page Rendering (with Before / After Slider on every card)
    -------------------------------------------------------------------------- */
@@ -1434,7 +1415,6 @@ function initProjectDetailPage() {
    -------------------------------------------------------------------------- */
 document.addEventListener("DOMContentLoaded", () => {
   initHeader();
-  initHeroBeforeAfter();
   renderStats();
   renderProcessSteps("home-process-grid");
   renderProcessSteps("services-process-grid");

@@ -24,9 +24,8 @@ window.ShivShaktiConfig = (() => {
       "Shiv Shakti Enterprise is a professional furniture contracting business providing complete furniture solutions for residential and commercial spaces. We specialize in designing, manufacturing and installing customized furniture according to clients' requirements.",
 
     // PLACEHOLDERS — Replace with your exact workshop / showroom details
-    city: "[CITY]",
-    fullAddress:
-      "[FULL ADDRESS], [CITY] — Replace with your workshop & showroom address",
+    city: "Ahmedabad",
+    fullAddress: "Ahmedabad, Gujarat",
     googleMapEmbedUrl:
       "https://www.google.com/maps?q=Ahmedabad,Gujarat,India&output=embed",
 
@@ -70,7 +69,7 @@ window.ShivShaktiConfig = (() => {
       id: "t1",
       name: "Rajesh Patel",
       role: "Homeowner — 3 BHK Residence",
-      location: "[CITY]",
+      location: "Ahmedabad",
       projectType: "Residential",
       quote:
         "Jay Jadvani and the Shiv Shakti Enterprise team executed our modular kitchen, master wardrobes, and living room TV unit with impeccable finish and zero delays.",
@@ -80,7 +79,7 @@ window.ShivShaktiConfig = (() => {
       id: "t2",
       name: "Meera Shah",
       role: "Founder — Brew & Grain Cafe",
-      location: "[CITY]",
+      location: "Ahmedabad",
       projectType: "Commercial",
       quote:
         "From custom solid-wood cafe tables to our service counter and wall paneling, their craftsmanship gave our cafe a warm, upscale atmosphere that customers compliment daily.",
@@ -90,7 +89,7 @@ window.ShivShaktiConfig = (() => {
       id: "t3",
       name: "Vikram Desai",
       role: "Director — FinEdge Advisory",
-      location: "[CITY]",
+      location: "Ahmedabad",
       projectType: "Commercial",
       quote:
         "We hired Shiv Shakti Enterprise for our 24-seat office workstations, executive cabin, and reception desk. Clean wiring management, sturdy hardware, and delivered right on schedule.",
@@ -100,7 +99,7 @@ window.ShivShaktiConfig = (() => {
       id: "t4",
       name: "Neha & Amit Joshi",
       role: "Homeowners — Duplex Villa",
-      location: "[CITY]",
+      location: "Ahmedabad",
       projectType: "Residential",
       quote:
         "Every inch of storage in our bedrooms and kitchen was tailored to our family's daily routine. Transparent pricing and genuinely trustworthy workmanship.",
